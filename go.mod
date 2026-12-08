@@ -1,6 +1,6 @@
 module github.com/upbound/provider-gcp-beta
 
-go 1.27.4
+go 1.27.5
 
 tool golang.org/x/tools/cmd/goimports
 
